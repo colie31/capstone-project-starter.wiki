@@ -11,4 +11,4 @@ MEMOREcall is an app that is a mix between a journal and an album. Experience so
 
 # [Featured List](https://github.com/colie31/capstone-project-starter/wiki/Featured-List)
 
-# [User Stories](https://github.com/colie31/capstone-project-starter/wiki/_new)
+# [User Stories](https://github.com/colie31/capstone-project-starter/wiki/User-Stories)
