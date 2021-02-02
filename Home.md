@@ -8,3 +8,5 @@ MEMOREcall is an app that is a mix between a journal and an album. Experience so
 * Add photos so you can remember what you seen.
 * Write a paragraph/sentences so you can remember your thoughts/ideas.
 * Add a various amount of pictures/sentences so you can remember the moment.
+
+# [Featured List](https://github.com/colie31/capstone-project-starter/wiki/Featured-List)
